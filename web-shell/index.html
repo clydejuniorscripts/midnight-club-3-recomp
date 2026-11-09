@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recomp Arcade</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Recomp Arcade</h1>
+    <p class="sub">One shell, many recompiled games. This is the "merge" layer —
+      each title is its own wasm module loaded into shared browser infrastructure.</p>
+    <p id="coi" class="pill"></p>
+  </header>
+
+  <main>
+    <section id="library" aria-busy="true">
+      <p class="dim">Loading library…</p>
+    </section>
+
+    <section id="player" hidden>
+      <button id="back">← library</button>
+      <h2 id="player-title"></h2>
+      <div id="stage"><canvas id="screen" width="640" height="480"></canvas></div>
+      <pre id="log" class="log"></pre>
+    </section>
+  </main>
+
+  <footer class="dim">
+    Bring your own legally-dumped game. No ROMs, XBEs, or assets are served by this shell.
+  </footer>
+
+  <script type="module" src="shell.js"></script>
+</body>
+</html>

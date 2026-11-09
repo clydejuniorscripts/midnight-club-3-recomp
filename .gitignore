@@ -1,0 +1,28 @@
+# Never commit anything derived from a game dump.
+games/
+*.z64
+*.n64
+*.xbe
+*.iso
+*.xex
+web-shell/modules/*/*.wasm
+web-shell/modules/*/*.c
+web-shell/games.json
+
+# generated / lifted output
+/gen/
+gen/
+games/*/gen/
+
+# bundled third-party toolchain & deps (not ours to ship)
+toolchain/
+.toolcache/
+external/
+node_modules/
+venv/
+
+# python / os
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store

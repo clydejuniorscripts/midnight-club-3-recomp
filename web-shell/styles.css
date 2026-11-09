@@ -1,0 +1,40 @@
+:root{
+  --bg:#0f1115; --panel:#171a21; --line:#272b36; --fg:#e6e8ee; --dim:#8b92a5;
+  --accent:#5aa0ff; --good:#48c774; --bad:#ff5a6a; --n64:#9b59ff; --xbox:#48c774;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}   /* must beat #library{display:grid} */
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:15px/1.5 system-ui,Segoe UI,Roboto,sans-serif}
+header,main,footer{max-width:1000px;margin:0 auto;padding:0 20px}
+header{padding-top:36px}
+h1{margin:0 0 4px;font-size:28px}
+.sub{color:var(--dim);margin:0 0 14px;max-width:70ch}
+.pill{display:inline-block;font-size:12.5px;padding:5px 11px;border-radius:999px;
+  border:1px solid var(--line);background:var(--panel)}
+.pill.good{color:var(--good);border-color:#2b5} .pill.bad{color:var(--bad);border-color:#633}
+.dim{color:var(--dim)} .small{font-size:12.5px} code{color:var(--accent)}
+
+#library{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  margin:28px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;
+  display:flex;flex-direction:column;gap:8px}
+.card h3{margin:2px 0;font-size:17px}
+.plat{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.5px;
+  padding:3px 8px;border-radius:6px;background:#222733;color:#fff}
+.plat.n64{background:var(--n64)} .plat.xbox{background:var(--xbox);color:#06240f}
+.meta{color:var(--dim);font-size:13px;display:flex;gap:8px;align-items:center}
+.badge{font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid var(--line)}
+.badge.built{color:var(--good);border-color:#2b5}
+.card button{margin-top:4px;padding:9px;border-radius:9px;border:1px solid var(--line);
+  background:var(--accent);color:#04101f;font-weight:700;cursor:pointer}
+.card button[disabled]{background:#222733;color:var(--dim);cursor:not-allowed;font-weight:500}
+
+#player{margin:24px 0}
+#back{background:none;border:1px solid var(--line);color:var(--fg);padding:6px 12px;
+  border-radius:8px;cursor:pointer;margin-bottom:12px}
+#stage{background:#000;border-radius:12px;overflow:hidden;display:flex;justify-content:center}
+#screen{width:100%;max-width:800px;image-rendering:pixelated;aspect-ratio:4/3}
+.log{background:#0a0c10;border:1px solid var(--line);border-radius:10px;padding:12px;
+  margin-top:12px;max-height:220px;overflow:auto;color:#aeb7c7;font-size:12.5px;white-space:pre-wrap}
+footer{padding:28px 20px 48px}
